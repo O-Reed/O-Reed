@@ -8,6 +8,8 @@
 
 </div>
 
+![Engineering dashboard showing focus areas, the data workflow, and technical toolkit](./engineering-dashboard.svg)
+
 I’m exploring how to turn raw data into dependable datasets, clear analytics, and useful applications. My interests span the full path from ingestion and validation to warehouse models and the APIs that serve them.
 
 ## Engineering focus
