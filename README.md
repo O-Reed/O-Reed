@@ -1,4 +1,4 @@
-![O-Reed | Data engineering, analytics, and backend systems](./profile-banner.svg)
+![Eason Chan | Data engineering, analytics, and backend systems](./profile-banner.svg)
 
 <div align="center">
 
@@ -10,7 +10,7 @@
 
 ![Engineering dashboard showing focus areas, the data workflow, and technical toolkit](./engineering-dashboard.svg)
 
-I’m exploring how to turn raw data into dependable datasets, clear analytics, and useful applications. My interests span the full path from ingestion and validation to warehouse models and the APIs that serve them.
+I’m Eason Chan (`@O-Reed`). I’m exploring how to turn raw data into dependable datasets, clear analytics, and useful applications. My interests span ingestion, validation, warehouse modeling, and the APIs that serve the data.
 
 ## Engineering focus
 
