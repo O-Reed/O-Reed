@@ -1,35 +1,37 @@
+![O-Reed | Data engineering, analytics, and backend systems](./profile-banner.svg)
+
 <div align="center">
 
-# O-Reed
-
-**Data engineering · Analytics · Backend development**
-
-Exploring how raw data becomes reliable datasets, useful insights, and applications people can use.
+![Data engineering](https://img.shields.io/badge/Data%20Engineering-0F766E?style=flat-square)
+![Analytics](https://img.shields.io/badge/Analytics-1D4ED8?style=flat-square)
+![Backend systems](https://img.shields.io/badge/Backend%20Systems-6D28D9?style=flat-square)
 
 </div>
 
----
+I’m exploring how to turn raw data into dependable datasets, clear analytics, and useful applications. My interests span the full path from ingestion and validation to warehouse models and the APIs that serve them.
 
-## Areas of focus
+## Engineering focus
 
-| Data pipelines | Analytics | Backend systems |
-| :--- | :--- | :--- |
-| Ingestion, batch processing, and transformation | SQL, data modeling, and reporting | APIs, databases, and application services |
+| Area | What I’m exploring |
+| :--- | :--- |
+| **Data pipelines** | Batch ingestion, incremental loads, schema evolution, and data quality checks. |
+| **Analytics engineering** | Modeling data for reporting, writing readable SQL, and tracking dependencies between datasets. |
+| **Backend development** | Designing APIs, working with relational databases, and making data accessible to applications. |
 
 ## Technical toolkit
 
-`Python` · `SQL` · `PySpark` · `Databricks` · `PostgreSQL` · `Git`
+| | Tools and technologies |
+| :--- | :--- |
+| **Languages** | `Python` · `SQL` |
+| **Data processing** | `PySpark` · `Databricks` |
+| **Databases and version control** | `PostgreSQL` · `Git` |
 
-## What I’m exploring
+## Questions I’m working through
 
-- **Reliable ingestion** — handling schema changes and checking data quality as records move through a pipeline.
-- **Warehouse lineage** — tracing where data comes from and how upstream changes affect downstream models.
-- **Data-backed applications** — connecting clean datasets to APIs and user-facing features.
+- **Ingestion reliability:** How can an incremental pipeline handle late records, schema drift, and safe reruns?
+- **Warehouse lineage:** How can a model make its upstream dependencies and downstream impact easy to trace?
+- **Data-backed applications:** What belongs in the transformation layer, and what should the API calculate or expose?
 
 ---
 
-<div align="center">
-
-<sub>Project repositories are private.</sub>
-
-</div>
+**Project visibility** · My project repositories are private.
