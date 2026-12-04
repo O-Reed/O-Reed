@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title desc">
-  <title id="title">O-Reed | Engineering profile</title>
+  <title id="title">Eason Chan | Engineering profile</title>
   <desc id="desc">Data engineering, analytics, and backend systems.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
@@ -15,7 +15,7 @@
   <path d="M50 54H89" stroke="url(#accent)" stroke-width="4" stroke-linecap="round"/>
   <g font-family="system-ui, sans-serif">
     <text x="105" y="59" fill="#8be9dd" font-size="14" font-weight="600" letter-spacing="2">ENGINEERING PROFILE</text>
-    <text x="47" y="132" fill="#f0f8ff" font-size="66" font-weight="750">O-Reed</text>
+    <text x="47" y="132" fill="#f0f8ff" font-size="66" font-weight="750">Eason Chan</text>
     <text x="51" y="174" fill="#b6cfdb" font-size="23">Data engineering · Analytics · Backend systems</text>
     <text x="51" y="210" fill="#8be9dd" font-size="15">From raw data to reliable applications</text>
   </g>
