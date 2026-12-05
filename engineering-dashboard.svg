@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" aria-labelledby="title description">
   <title id="title">O-Reed engineering dashboard</title>
-  <desc id="description">Production data platforms processing over 3 TB per day, 99.7% pipeline SLA, and a 42% reduction in annual compute cost after a warehouse migration.</desc>
+  <desc id="description">Technical focus areas include data platforms, streaming and batch, and ML data infrastructure. The workflow covers ingestion, validation, modeling, and serving.</desc>
   <defs>
     <linearGradient id="shell" x2="100%" y2="100%">
       <stop stop-color="#111f35"/><stop offset="1" stop-color="#0b282d"/>
@@ -19,16 +19,16 @@
       <rect x="608" y="209" width="320" height="193" rx="12"/>
     </g>
     <g font-size="20" font-weight="700">
-      <text x="50" y="124" fill="#5eead4">3+ TB/day</text>
-      <text x="357" y="124" fill="#93c5fd">99.7% SLA</text>
-      <text x="664" y="124" fill="#c4b5fd">42% lower cost</text>
+      <text x="50" y="124" fill="#5eead4">Data platforms</text>
+      <text x="357" y="124" fill="#93c5fd">Streaming &amp; batch</text>
+      <text x="664" y="124" fill="#c4b5fd">ML data infrastructure</text>
       <text x="50" y="246" fill="#eff9ff">Data workflow</text>
       <text x="627" y="246" fill="#eff9ff">Technical toolkit</text>
     </g>
     <g fill="#adc5d5" font-size="14">
-      <text x="50" y="154">Production platform throughput</text>
-      <text x="357" y="154">Production pipeline reliability</text>
-      <text x="664" y="154">Annual compute after migration</text>
+      <text x="50" y="154">Warehouses · Lakehouses · Modeling</text>
+      <text x="357" y="154">Event ingestion · CDC · ETL/ELT</text>
+      <text x="664" y="154">Features · Training data · Inference</text>
       <text x="50" y="369">Governance, quality checks, and lineage across every layer.</text>
     </g>
     <g font-size="15" font-weight="600">
