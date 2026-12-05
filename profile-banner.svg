@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="252" viewBox="0 0 960 252" role="img" aria-labelledby="title desc">
   <title id="title">Eason Chan | Engineering profile</title>
-  <desc id="desc">Data engineering, analytics, and backend systems.</desc>
+  <desc id="desc">Senior Data Engineer specializing in data platforms, streaming, and ML data infrastructure.</desc>
   <defs>
     <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox">
       <stop stop-color="#091527"/><stop offset="1" stop-color="#103336"/>
@@ -16,8 +16,8 @@
   <g font-family="system-ui, sans-serif">
     <text x="105" y="59" fill="#8be9dd" font-size="14" font-weight="600" letter-spacing="2">ENGINEERING PROFILE</text>
     <text x="47" y="132" fill="#f0f8ff" font-size="66" font-weight="750">Eason Chan</text>
-    <text x="51" y="174" fill="#b6cfdb" font-size="23">Data engineering · Analytics · Backend systems</text>
-    <text x="51" y="210" fill="#8be9dd" font-size="15">From raw data to reliable applications</text>
+    <text x="51" y="174" fill="#b6cfdb" font-size="25">Senior Data Engineer</text>
+    <text x="51" y="210" fill="#8be9dd" font-size="16">Data platforms · Streaming &amp; batch · ML data infrastructure</text>
   </g>
   <g fill="none" stroke="url(#accent)" stroke-width="3">
     <path d="M701 85H745Q760 85 760 100V112Q760 126 777 126H808M701 167H745Q760 167 760 152V140Q760 126 777 126M808 126H869"/>
