@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="438" viewBox="0 0 960 438" role="img" aria-labelledby="title description">
   <title id="title">O-Reed engineering dashboard</title>
-  <desc id="description">Focus areas: data pipelines, analytics, and backend systems. Toolkit: Python, SQL, PySpark, Databricks, PostgreSQL, and Git.</desc>
+  <desc id="description">Production data platforms processing over 3 TB per day, 99.7% pipeline SLA, and a 42% reduction in annual compute cost after a warehouse migration.</desc>
   <defs>
     <linearGradient id="shell" x2="100%" y2="100%">
       <stop stop-color="#111f35"/><stop offset="1" stop-color="#0b282d"/>
@@ -19,17 +19,17 @@
       <rect x="608" y="209" width="320" height="193" rx="12"/>
     </g>
     <g font-size="20" font-weight="700">
-      <text x="50" y="124" fill="#5eead4">Data pipelines</text>
-      <text x="357" y="124" fill="#93c5fd">Analytics</text>
-      <text x="664" y="124" fill="#c4b5fd">Backend systems</text>
+      <text x="50" y="124" fill="#5eead4">3+ TB/day</text>
+      <text x="357" y="124" fill="#93c5fd">99.7% SLA</text>
+      <text x="664" y="124" fill="#c4b5fd">42% lower cost</text>
       <text x="50" y="246" fill="#eff9ff">Data workflow</text>
       <text x="627" y="246" fill="#eff9ff">Technical toolkit</text>
     </g>
     <g fill="#adc5d5" font-size="14">
-      <text x="50" y="154">Ingestion · Validation · Schema drift</text>
-      <text x="357" y="154">SQL models · Lineage · Reporting</text>
-      <text x="664" y="154">APIs · Databases · Services</text>
-      <text x="50" y="369">Focus: dependable data from ingestion to delivery.</text>
+      <text x="50" y="154">Production platform throughput</text>
+      <text x="357" y="154">Production pipeline reliability</text>
+      <text x="664" y="154">Annual compute after migration</text>
+      <text x="50" y="369">Governance, quality checks, and lineage across every layer.</text>
     </g>
     <g font-size="15" font-weight="600">
       <rect x="50" y="272" width="110" height="51" rx="8" fill="#144343"/>
@@ -45,9 +45,9 @@
       </g>
     </g>
     <g font-size="15" fill="#d9e9f4">
-      <circle cx="633" cy="277" r="4" fill="#5eead4"/><text x="647" y="282">Python · SQL</text>
-      <circle cx="633" cy="310" r="4" fill="#60a5fa"/><text x="647" y="315">PySpark · Databricks</text>
-      <circle cx="633" cy="343" r="4" fill="#a78bfa"/><text x="647" y="348">PostgreSQL · Git</text>
+      <circle cx="633" cy="277" r="4" fill="#5eead4"/><text x="647" y="282">Spark · Kafka · Kinesis</text>
+      <circle cx="633" cy="310" r="4" fill="#60a5fa"/><text x="647" y="315">Snowflake · dbt · Delta Lake</text>
+      <circle cx="633" cy="343" r="4" fill="#a78bfa"/><text x="647" y="348">Airflow · AWS · Databricks</text>
     </g>
   </g>
 </svg>
